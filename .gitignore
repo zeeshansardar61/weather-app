@@ -1,0 +1,39 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Gradle / build output
+.gradle/
+build/
+**/build/
+out/
+
+# Local configuration
+local.properties
+.idea/
+*.iml
+.cxx/
+captures/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keystore
+*.jks
+*.keystore
+
+# Coverage / reports
+**/*.exec
+.kotlin/

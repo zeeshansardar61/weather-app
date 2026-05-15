@@ -1,0 +1,11 @@
+name: Nightly
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # 02:00 UTC daily
+  workflow_dispatch:
+
+jobs:
+  full-suite:
+    name: Full test suite (unit + instrumented + lint)
+    uses: ./.github/workflows/ci.yml

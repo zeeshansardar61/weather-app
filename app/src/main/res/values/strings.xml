@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Denzel Weather</string>
+    <string name="loading">Loading current conditions…</string>
+    <string name="permission_needed">Location permission is required to fetch local weather.</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="retry">Retry</string>
+    <string name="generic_error">Could not load weather. Pull down to retry.</string>
+    <string name="forecast_heading">Next days</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind</string>
+    <string name="celsius_unit">°C</string>
+    <string name="percent_unit">%%</string>
+    <string name="kmh_unit">km/h</string>
+</resources>
