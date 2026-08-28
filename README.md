@@ -107,6 +107,14 @@ Together these address the LEAN principles of *continuous feedback*,
 *keep it simple*, and *practice continuous improvement* — the pipeline
 only does work that is actually warranted by the change.
 
+## Security checks (CI)
+
+In addition to functional/unit/UI testing, the repo includes lightweight security-focused checks:
+
+- `codeql.yml`: static analysis for Kotlin/Java code paths (CodeQL).
+- `dependency-review.yml`: blocks risky dependency changes in PRs (Dependency Review).
+- `gitleaks.yml`: scans for accidentally committed secrets and uploads SARIF to GitHub.
+
 ---
 
 ## Building & running
