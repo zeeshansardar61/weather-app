@@ -115,6 +115,26 @@ In addition to functional/unit/UI testing, the repo includes lightweight securit
 - `dependency-review.yml`: blocks risky dependency changes in PRs (Dependency Review).
 - `gitleaks.yml`: scans for accidentally committed secrets and uploads SARIF to GitHub.
 
+## Reproducing the project
+
+Local runs:
+
+- Tier 1 (fast unit tests): `./gradlew :app:testDebugUnitTest`
+- Tier 2 (static + assemble): `./gradlew :app:lintDebug :app:assembleDebug`
+- Tier 3 (instrumented UI tests): `./gradlew :app:connectedDebugAndroidTest` (requires an emulator/device)
+
+CI runs (GitHub Actions):
+
+- Pull requests: Tier 1 + Tier 2 (Tier 1 may be skipped by path-based selection)
+- Nightly/manual: Tier 1 + Tier 2 + Tier 3
+- Security checks: run on PRs and scheduled runs (see workflows above)
+
+Where to find results:
+
+- Actions artifacts: `unit-test-reports/`, `instrumented-test-reports/`, `weather-app-debug/`
+- PR annotations: unit test failures are surfaced directly in the PR checks view
+- Security findings: SARIF uploads appear under the repo’s Security/Code scanning views
+
 ---
 
 ## Building & running
